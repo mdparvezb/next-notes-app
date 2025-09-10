@@ -62,21 +62,21 @@ const ViewNote = ({ params }) => {
   return (
     <div className="w-full h-screen mt-20 flex flex-col justify-start items-center px-5 overflow-hidden">
       <h2 className="text-2xl md:text-3xl font-bold text-black">View Note</h2>
-      <div className="w-full md:w-[480px] mt-8 flex flex-col gap-2">
+      <div className="w-full md:w-[480px] lg:w-[600px] mt-8 flex flex-col gap-2 items-center">
         <input
           onChange={(e) => setTitle(e.target.value)}
           defaultValue={title}
           disabled={disable}
-          className="bg-gray-50 px-4 py-2 w-full md:w-[500px] lg:w-[600px] resize-none tracking-wider shadow-md border border-orange-100 focus:outline-blue-400"
+          className="bg-gray-50 px-4 py-2 w-full md:w-[480px] lg:w-[600px] resize-none tracking-wider shadow-md border border-orange-100 focus:outline-blue-400"
         />
         <textarea
           value={description}
           onChange={(e) => setDescription(e.target.value)}
           disabled={disable}
-          className="bg-gray-50 p-4 w-full md:w-[500px] lg:w-[600px] min-h-[300px] resize-none tracking-wider shadow-md border border-orange-100 focus:outline-blue-400"
+          className="bg-gray-50 p-4 w-full md:w-[480px] lg:w-[600px] min-h-[300px] resize-none tracking-wider shadow-md border border-orange-100 focus:outline-blue-400"
         ></textarea>
 
-        <div className="w-full flex justify-center gap-1 my-2">
+        <div className="w-full flex md:w-[480px] lg:w-[600px] justify-center gap-1 my-2">
           <button
             onClick={() => setDisable(false)}
             className="w-full px-4 py-2 bg-orange-400 text-white cursor-pointer hover:opacity-90 font-semibold"

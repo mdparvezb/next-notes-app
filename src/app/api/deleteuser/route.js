@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import userModel from "../../../../lib/models/userModel";
 import { NextURL } from "next/dist/server/web/next-url";
+import noteModel from "../../../../lib/models/noteModel";
 
 const { ConnectDB } = require("../../../../lib/config/db");
 
@@ -11,7 +12,7 @@ export async function DELETE(request) {
 
   try {
     const user = await userModel.findOneAndDelete({ email: email });
-    console.log("user deleted");
+    const deletesNotes = await noteModel.deleteMany({ email: email });
     return NextResponse.json({
       message: "User deleted Successfully",
       success: true,

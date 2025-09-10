@@ -29,7 +29,7 @@ export default function RootLayout({ children }) {
         <StoreProvider>
           <ProtectRoute>
             <Navbar />
-            <ToastContainer position="top-center" autoClose={3} />
+            <ToastContainer position="top-center" autoClose={1500} />
             {children}
           </ProtectRoute>
         </StoreProvider>
